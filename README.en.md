@@ -32,13 +32,13 @@ I combine a **business-driven corporate mindset** with rigorous technical execut
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Icarcon](https://github.com/SirMcOne/icarcon)** · [web](https://icarcon.com) | Self-hosted SUNAT/OSE e-invoicing JSON API and web portal (Peru): invoices, credit/debit notes, dispatch guides, A4/80 mm PDFs, SIRE/RUC/DNI lookups, and cron-based retries on shared hosting. | `PHP 8.1+` · `MySQL / SQLite` · `SUNAT / OSE` |
+| **[Icarcon](https://icarcon.com)** | Self-hosted SUNAT/OSE e-invoicing JSON API and web portal (Peru): invoices, credit/debit notes, dispatch guides, A4/80 mm PDFs, SIRE/RUC/DNI lookups, and cron-based retries on shared hosting. | `PHP 8.1+` · `MySQL / SQLite` · `SUNAT / OSE` |
 | **[Mexenger](https://github.com/SirMcOne/mexenger)** | Zero-cloud, *local-first* messaging platform with end-to-end encryption (E2E / MLS) and blind-mailbox relay without storing or reading chat history on servers. | `Rust` · `Go` · `E2E / MLS` |
-| **[Contabb](https://github.com/SirMcOne/contabb)** · [web](https://contabb.com) | Multi-tenant web accounting system for Peru: double-entry bookkeeping, PCGE chart of accounts, tax ledgers, and PostgreSQL Row-Level Security (RLS) compiled into a single binary. | `Go` · `PostgreSQL 16` · `SSR` |
-| **[Floubis](https://github.com/SirMcOne/Floubis)** · [web](https://floubis.com) | Ultra-lightweight web application designed to streamline day-to-day commercial business workflows with a fast, modern UX. | `TypeScript` · `React` · `Vite` |
+| **[Contabb](https://contabb.com)** | Multi-tenant web accounting system for Peru: double-entry bookkeeping, PCGE chart of accounts, tax ledgers, and PostgreSQL Row-Level Security (RLS) compiled into a single binary. | `Go` · `PostgreSQL 16` · `SSR` |
+| **[Floubis](https://floubis.com)** | Ultra-lightweight web application designed to streamline day-to-day commercial business workflows with a fast, modern UX. | `TypeScript` · `React` · `Vite` |
 | **[Marketplace](https://github.com/SirMcOne/marketplace)** | B2B/B2C marketplace for physical goods, digital downloads, and live services featuring subscriptions, Stripe Connect, local payments (Yape/Plin/Nequi), GCS Signed URLs, and a public B2B API. | `Next.js 16` · `NestJS 12` · `Prisma` · `PostgreSQL` |
-| **[Holeto](https://github.com/SirMcOne/Holeto)** | Dynamic multi-property hotel chain web platform featuring an online booking engine, rate & package management, and a multi-role administrative dashboard. | `PHP` · `JavaScript` · `MySQL` |
-| **[Feztin](https://github.com/SirMcOne/feztin)** | Event and attendee management platform with registration, private access control, QR check-in codes, and an organizer dashboard built for shared hosting. | `React` · `Vite` · `PHP` · `MySQL` |
+| **[Holeto](https://guizadoportillohoteles.com)** | Dynamic multi-property hotel chain web platform featuring an online booking engine, rate & package management, and a multi-role administrative dashboard. | `PHP` · `JavaScript` · `MySQL` |
+| **[Feztin](https://feztin.com)** | Event and attendee management platform with registration, private access control, QR check-in codes, and an organizer dashboard built for shared hosting. | `React` · `Vite` · `PHP` · `MySQL` |
 
 ---
 
