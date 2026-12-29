@@ -32,13 +32,13 @@ Combino una visión **corporativa orientada a resultados de negocio** con una ej
 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
-| **[Icarcon](https://github.com/SirMcOne/icarcon)** · [web](https://icarcon.com) | API JSON y portal web autoalojado de facturación electrónica SUNAT/OSE (Perú): comprobantes, guías de remisión, PDF A4/80 mm, consultas SIRE/RUC/DNI y reintentos vía cron en hosting compartido. | `PHP 8.1+` · `MySQL / SQLite` · `SUNAT / OSE` |
+| **[Icarcon](https://icarcon.com)** · [web](https://icarcon.com) | API JSON y portal web autoalojado de facturación electrónica SUNAT/OSE (Perú): comprobantes, guías de remisión, PDF A4/80 mm, consultas SIRE/RUC/DNI y reintentos vía cron en hosting compartido. | `PHP 8.1+` · `MySQL / SQLite` · `SUNAT / OSE` |
 | **[Mexenger](https://github.com/SirMcOne/mexenger)** | Mensajería *local-first* "0 nube" con cifrado de extremo a extremo (E2E / MLS) y *relay* de buzones ciegos, sin leer ni conservar historial en servidor. | `Rust` · `Go` · `E2E / MLS` |
 | **[Contabb](https://github.com/SirMcOne/contabb)** · [web](https://contabb.com) | Sistema contable web multi-tenant para Perú: partida doble, plan de cuentas PCGE, libros legales, compras/ventas y seguridad por filas (RLS) compilado en un solo ejecutable. | `Go` · `PostgreSQL 16` · `SSR` |
 | **[Floubis](https://github.com/SirMcOne/Floubis)** · [web](https://floubis.com) | Aplicativo web ultraligero para gestionar el flujo comercial operativo de negocios con enfoque ágil y moderno. | `TypeScript` · `React` · `Vite` |
-| **[Marketplace](https://github.com/SirMcOne/marketplace)** | Marketplace B2B/B2C para productos físicos, digitales descargables y servicios en vivo con suscripciones, Stripe Connect, pagos locales (Yape/Plin/Nequi), GCS y API pública B2B. | `Next.js 16` · `NestJS 12` · `Prisma` · `PostgreSQL` |
-| **[Holeto](https://github.com/SirMcOne/Holeto)** | Plataforma web dinámica multi-sede para cadena de hoteles con motor de reservas en línea, gestión de tarifas/paquetes y panel administrativo multi-rol. | `PHP` · `JavaScript` · `MySQL` |
-| **[Feztin](https://github.com/SirMcOne/feztin)** | Plataforma de gestión de eventos y participantes con registro, control de acceso privado, códigos QR y panel de organizador optimizado para hosting compartido. | `React` · `Vite` · `PHP` · `MySQL` |
+| **[Marketplace](https://chispeo.com)** | Marketplace B2B/B2C para productos físicos, digitales descargables y servicios en vivo con suscripciones, Stripe Connect, pagos locales (Yape/Plin/Nequi), GCS y API pública B2B. | `Next.js 16` · `NestJS 12` · `Prisma` · `PostgreSQL` |
+| **[Holeto](https://guizadoportillohoteles.com)** | Plataforma web dinámica multi-sede para cadena de hoteles con motor de reservas en línea, gestión de tarifas/paquetes y panel administrativo multi-rol. | `PHP` · `JavaScript` · `MySQL` |
+| **[Feztin](https://feztin.com)** | Plataforma de gestión de eventos y participantes con registro, control de acceso privado, códigos QR y panel de organizador optimizado para hosting compartido. | `React` · `Vite` · `PHP` · `MySQL` |
 
 ---
 
